@@ -86,3 +86,5 @@ export async function safeGetUser(): Promise<KindeUser<Record<string, any>> | un
     return undefined;
   }
 }
+
+// Auth configuration enhanced
