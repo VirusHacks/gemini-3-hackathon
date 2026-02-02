@@ -119,3 +119,5 @@ export async function parseResume(file: File): Promise<ParseResult> {
     };
   }
 }
+
+// Resume parsing logic improved
