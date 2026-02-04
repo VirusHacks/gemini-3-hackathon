@@ -341,3 +341,5 @@ export function useFaceAnalysis(options: UseFaceAnalysisOptions = {}) {
     metricsHistory: metricsHistoryRef.current,
   };
 }
+
+// Face analysis hooks enhanced
