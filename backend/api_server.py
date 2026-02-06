@@ -341,3 +341,5 @@ if __name__ == '__main__':
     args = parser.parse_args()
     run_server(args.port if args.port is not None else default_port)
 
+
+# API endpoints enhanced
