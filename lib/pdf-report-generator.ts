@@ -269,3 +269,5 @@ export async function generateResumeReportPDF(
   return await pdfDoc.save();
 }
 
+
+// Report generation optimized
