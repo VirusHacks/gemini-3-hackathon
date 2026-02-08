@@ -194,3 +194,5 @@ by giving them **direction, not noise**.
 > We give direction.
 
 **Edify-AI is Google Maps for your career.**
+
+<!-- Documentation updated -->
